@@ -1,0 +1,7 @@
+{
+  "test_command": "npm test",
+  "dev_command": "npm run dev",
+  "dev_url": "http://localhost:5173",
+  "related_repos": ["../legacy-app"],
+  "focus": ["correctness", "impact on shared components", "parity with legacy-app"]
+}

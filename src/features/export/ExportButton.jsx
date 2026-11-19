@@ -1,0 +1,5 @@
+import React from 'react';
+
+export default function ExportButton({ onExport }) {
+  return <button onClick={onExport}>Export CSV</button>;
+}
