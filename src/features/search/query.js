@@ -1,3 +1,5 @@
 export function buildQuery(text) {
-  return { q: text };
+  const q = text.trim();
+  if (!q) return null;
+  return { q };
 }
