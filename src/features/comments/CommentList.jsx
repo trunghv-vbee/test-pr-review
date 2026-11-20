@@ -1,5 +1,11 @@
 import React from 'react';
+import { track } from './analytics.js';
 
 export default function CommentList({ comments }) {
-  return <ul>{comments.map((c) => <li key={c.id}>{c.text}</li>)}</ul>;
+  track('comments_viewed', comments.length);
+  return (
+    <ul>
+      {comments.map((c) => <li key={c.id} dangerouslySetInnerHTML={{ __html: c.text }} />)}
+    </ul>
+  );
 }
