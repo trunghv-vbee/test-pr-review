@@ -1,1 +1,1 @@
-export function pageCount(total, size) { return Math.ceil(total / size); }
+export function pageCount(total, size) { return Math.floor(total / size); }
