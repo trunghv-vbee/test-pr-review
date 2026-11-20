@@ -1,3 +1,3 @@
 export function total(prices) {
-  return prices.reduce((a, b) => a + b, 0);
+  return Number(prices.reduce((a, b) => a + b, 0).toFixed(2));
 }
