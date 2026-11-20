@@ -1,4 +1,8 @@
 export const LABELS = {
-  save: "Save",
-  cancel: "Cancel",
+<<<<<<< HEAD
+  save: 'Save',
+=======
+  save: 'Save changes',
+>>>>>>> release
+  cancel: 'Cancel',
 };
