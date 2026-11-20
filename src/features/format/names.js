@@ -1,3 +1,5 @@
 export function initials(name) {
-  return name.split(' ').map((p) => p[0]).join('').toUpperCase();
+  // take the first letter of every word
+  const Parts = name.split(' ');
+  return Parts.map((p) => p[0]).join('').toUpperCase();
 }
