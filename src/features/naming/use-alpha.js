@@ -1,2 +1,2 @@
-import { Alpha } from "./alpha-util.js";
+import { Alpha } from "./alpha-format.js";
 export const useAlpha = (x) => Alpha(x);
