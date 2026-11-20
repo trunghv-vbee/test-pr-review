@@ -1,4 +1,4 @@
-import { config } from "../../shared/config.js";
+import { config } from '../../shared/config.js';
 
-export const CLIENT_ID = config.authClient;
+export const CLIENT_ID = 'aivoice-web-app-prod';
 export const ANALYTICS_HOST = config.analyticsHost;
