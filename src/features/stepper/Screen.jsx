@@ -8,6 +8,7 @@ export default function Stepper() {
       <button onClick={() => setN(clamp(n - 1))}>-</button>
       <span>{n}</span>
       <button onClick={() => setN(clamp(n + 1))}>+</button>
+      <input value={n} onChange={(e) => setN(clamp(parseInt(e.target.value, 10)))} />
     </div>
   );
 }

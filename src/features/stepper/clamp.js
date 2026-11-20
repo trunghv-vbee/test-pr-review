@@ -1,1 +1,1 @@
-export const clamp = (n) => Math.min(n, 99);
+export const clamp = (n) => Math.max(1, Math.min(n, 99));
