@@ -1,4 +1,9 @@
 export function readSession(storage) {
   const raw = storage.getItem('session');
-  return raw ? JSON.parse(raw) : null;
+  console.log('session raw', raw);
+  try {
+    return raw ? JSON.parse(raw) : null;
+  } catch {
+    return null;
+  }
 }
