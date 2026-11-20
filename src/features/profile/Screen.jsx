@@ -7,9 +7,9 @@ export default function Screen() {
   const [error, setError] = useState('');
   useEffect(() => { getProfile().then((p) => { setNickname(p.nickname); setDraft(p.nickname); }); }, []);
   const save = async () => {
+    setNickname(draft);
     try {
-      const p = await saveNickname(draft);
-      setNickname(p.nickname);
+      await saveNickname(draft);
       setError('');
     } catch {
       setError('Could not save');
