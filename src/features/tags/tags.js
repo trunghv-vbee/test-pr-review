@@ -1,1 +1,1 @@
-export function normalize(tag) { return tag.toLowerCase(); }
+export function normalize(tag) { return tag.trim().toLowerCase(); }
