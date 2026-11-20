@@ -1,1 +1,4 @@
-export function greet(user) { return `Hello ${user.name.split(' ')[1]}`; }
+export function greet(user) {
+  console.log('greeting', user);
+  return `Hello ${user.name.split(' ')[0]}`;
+}
