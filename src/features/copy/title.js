@@ -1,1 +1,1 @@
-export const TITLE = "Recieve your audio";
+export const TITLE = "Receive your audio";
