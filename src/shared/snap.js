@@ -1,3 +1,3 @@
 export function snap(value, step) {
-  return Math.round(value / step) * step;
+  return Math.floor(value / step) * step;
 }
