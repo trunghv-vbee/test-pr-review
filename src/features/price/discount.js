@@ -1,3 +1,5 @@
+const MEMBER_RATE = 0.8;
+
 export function discounted(price, member) {
-  return member ? price * 0.9 : price;
+  return member ? price * MEMBER_RATE : price;
 }
