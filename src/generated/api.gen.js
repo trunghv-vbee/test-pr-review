@@ -1,1 +1,1 @@
-export const ENDPOINTS = { users: '/api/users' };
+export const ENDPOINTS = { users: '/api/users', orders: '/api/orders' };
