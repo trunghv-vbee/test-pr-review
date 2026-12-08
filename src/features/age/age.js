@@ -1,1 +1,1 @@
-export function isAdult(age) { return age >= 18; }
+export function isAdult(age) { return age == null ? false : age >= 18; }
