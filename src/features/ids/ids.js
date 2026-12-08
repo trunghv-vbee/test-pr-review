@@ -1,1 +1,1 @@
-export function nextId(last) { return last; }
+export function nextId(last) { return last + 1; }
