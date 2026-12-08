@@ -1,5 +1,14 @@
-import React from "react";
+import React, { useState } from 'react';
 
 export default function Screen() {
-  return <div><h2>Export</h2><button disabled>Export</button></div>;
+  const [show, setShow] = useState(false);
+  return (
+    <div>
+      <h2>Export</h2>
+      <span onMouseEnter={() => setShow(true)} onMouseLeave={() => setShow(false)}>
+        <button disabled>Export</button>
+      </span>
+      {show && <p role="tooltip">Pick at least one line first.</p>}
+    </div>
+  );
 }
