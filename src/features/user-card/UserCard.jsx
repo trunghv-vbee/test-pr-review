@@ -5,6 +5,7 @@ export default function UserCard({ user, loading }) {
     <div className="card">
       <h3>{user.name}</h3>
       <p>{user.email}</p>
+      <p className="role">{user.role}</p>
     </div>
   );
 }
